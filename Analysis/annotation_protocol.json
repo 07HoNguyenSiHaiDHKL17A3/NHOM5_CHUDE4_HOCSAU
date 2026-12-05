@@ -1,0 +1,181 @@
+{
+  "date": "2026-10-28",
+  "archive": "ChuDe4_ket_qua_btl_bc9436ca0e28.zip",
+  "archive_sha256": "11aaa8fbde9409354eb3bc382f44714c557f2a85f2edeb0cf36470a78326c24c",
+  "study_key": "bc9436ca0e28",
+  "code_version": "topic4-nmt-de-en-v2.2",
+  "annotation_origin": "AI_assisted",
+  "human_review_complete": false,
+  "original_rows": 60,
+  "original_source_file": "error_annotation_template.csv",
+  "paired_rows": 60,
+  "paired_unique_sources": 20,
+  "paired_seed": 42,
+  "length_definition": "Số từ câu Đức tách bằng khoảng trắng: ≤10, 11–20, 21–30, >30.",
+  "selection_method": "pandas.DataFrame.sample(n=5, random_state=20261028 + stratum_index) trên từng nhóm của paired_error_examples.csv, theo thứ tự tệp gốc.",
+  "selection_pandas_version": "2.2.3",
+  "selection_numpy_version": "2.3.5",
+  "selected_samples": [
+    {
+      "sample_id": "test-4849",
+      "source_words": 7,
+      "length_group": "≤10"
+    },
+    {
+      "sample_id": "test-840",
+      "source_words": 10,
+      "length_group": "≤10"
+    },
+    {
+      "sample_id": "test-4025",
+      "source_words": 8,
+      "length_group": "≤10"
+    },
+    {
+      "sample_id": "test-5036",
+      "source_words": 5,
+      "length_group": "≤10"
+    },
+    {
+      "sample_id": "test-7523",
+      "source_words": 8,
+      "length_group": "≤10"
+    },
+    {
+      "sample_id": "test-5960",
+      "source_words": 12,
+      "length_group": "11–20"
+    },
+    {
+      "sample_id": "test-3289",
+      "source_words": 14,
+      "length_group": "11–20"
+    },
+    {
+      "sample_id": "test-4118",
+      "source_words": 11,
+      "length_group": "11–20"
+    },
+    {
+      "sample_id": "test-759",
+      "source_words": 14,
+      "length_group": "11–20"
+    },
+    {
+      "sample_id": "test-4290",
+      "source_words": 18,
+      "length_group": "11–20"
+    },
+    {
+      "sample_id": "test-4193",
+      "source_words": 30,
+      "length_group": "21–30"
+    },
+    {
+      "sample_id": "test-1260",
+      "source_words": 25,
+      "length_group": "21–30"
+    },
+    {
+      "sample_id": "test-3245",
+      "source_words": 26,
+      "length_group": "21–30"
+    },
+    {
+      "sample_id": "test-1748",
+      "source_words": 26,
+      "length_group": "21–30"
+    },
+    {
+      "sample_id": "test-3725",
+      "source_words": 26,
+      "length_group": "21–30"
+    },
+    {
+      "sample_id": "test-7992",
+      "source_words": 39,
+      "length_group": ">30"
+    },
+    {
+      "sample_id": "test-1308",
+      "source_words": 43,
+      "length_group": ">30"
+    },
+    {
+      "sample_id": "test-1353",
+      "source_words": 38,
+      "length_group": ">30"
+    },
+    {
+      "sample_id": "test-8077",
+      "source_words": 45,
+      "length_group": ">30"
+    },
+    {
+      "sample_id": "test-2615",
+      "source_words": 36,
+      "length_group": ">30"
+    }
+  ],
+  "limitations": [
+    "Chỉ seed 42 được đọc nghĩa trong mẫu này.",
+    "Nhãn do AI hỗ trợ, chưa có người chấm độc lập.",
+    "Không suy tỷ lệ lỗi toàn bộ test từ mẫu 60 chrF thấp hoặc 20 nguồn phân tầng.",
+    "Không chạy lại huấn luyện, giải mã hay bootstrap trong bước phân tích này."
+  ],
+  "error_type_definitions": {
+    "MISTRANSLATION": "Sai nghĩa hoặc sai quan hệ giữa các ý",
+    "OMISSION": "Bỏ nội dung hoặc sắc thái có trong câu nguồn",
+    "ADDITION": "Thêm nội dung không có căn cứ trong câu nguồn",
+    "REPETITION": "Lặp từ, cụm hoặc chuỗi ký tự ngoài yêu cầu câu nguồn",
+    "NUMBER": "Sai giá trị số",
+    "NAMED_ENTITY": "Sai hoặc mất tên riêng",
+    "GRAMMAR": "Lỗi ngữ pháp hoặc cấu trúc diễn đạt tiếng Anh",
+    "UNTRANSLATED": "Giữ từ nguồn chưa dịch trong bản dịch tiếng Anh",
+    "MALFORMED_WORD": "Sinh từ hoặc chuỗi không thành từ phù hợp",
+    "ACCEPTABLE_VARIANT": "Cách dịch chấp nhận được dù khác tham chiếu",
+    "CONTEXT_UNCERTAIN": "Chưa đủ ngữ cảnh để kết luận đầy đủ"
+  },
+  "reported_training_runs": 21,
+  "unchanged_scientific_configuration": {
+    "train_cap": null,
+    "epochs": 15,
+    "val_cap": null,
+    "test_cap": null,
+    "vocab_size": 8000,
+    "dim": 256,
+    "layers": 2,
+    "heads": 4,
+    "ff": 1024,
+    "batch_size": 64,
+    "max_tokens": 4096,
+    "max_attention": 1200000,
+    "max_generation": 384,
+    "bootstrap": 1000,
+    "mode": "BTL",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "data_seed": 2026,
+    "dropout": 0.1,
+    "clip_norm": 1.0,
+    "patience": 15,
+    "max_train_words": 80,
+    "fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "label_smoothing": 0.0,
+    "direction": "de-en",
+    "code_version": "topic4-nmt-de-en-v2.2",
+    "tokenizer_policy": "fixed_smallest_subset",
+    "transformer_embedding_init": "scaled_normal_dim_inverse_sqrt_v1",
+    "learning_rate_by_family": {
+      "LSTM": 0.001,
+      "Transformer": 0.001
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "annotation_rows": 120,
+  "original_rows": 60,
+  "paired_rows": 60,
+  "paired_unique_sources": 20,
+  "paired_sources_per_length_group": 5,
+  "paired_models_per_source": 3,
+  "reviewed_by_human": 0,
+  "annotation_origin": "AI_assisted",
+  "workbook_csv_text_equality": true,
+  "original_tables_and_figures_identical": true,
+  "original_zip_unchanged": true,
+  "source_sha256": "11aaa8fbde9409354eb3bc382f44714c557f2a85f2edeb0cf36470a78326c24c",
+  "incomplete_review_export_blocked": true,
+  "freeze_panes_verified": true,
+  "training_runs_added": 0,
+  "test_scores_modified": false,
+  "bootstrap_recomputed": false
+}
